@@ -1,16 +1,32 @@
-## Hi there 👋
+# ¡Hola! Soy Juan Pablo Franco Ortiz
 
-<!--
-**JPFRANCO-P/JPFRANCO-P** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero en Software y Minería de Datos** egresado de la Universidad Autónoma de Guadalajara (UAG), con experiencia en desarrollo web, redes, bases de datos y backend. Apasionado por la creación de páginas web y en busca de oportunidades para aportar mis conocimientos en un entorno profesional desafiante.
 
-Here are some ideas to get you started:
+ Guadalajara, Jalisco, México
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+##  Habilidades y Tecnologías
+
+### Lenguajes de Programación y Web
+* Python
+* JavaScript
+* HTML5
+* CSS
+
+### Bases de Datos y Herramientas
+* MySQL
+* phpMyAdmin
+* Cisco
+
+
+## Idiomas
+* **Español:** Nativo
+* **Inglés:** Intermedio
+
+---
+
+## Contacto
+
+* Email : juanpablofrancoortiz@gmail.com
+
